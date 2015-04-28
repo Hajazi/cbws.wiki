@@ -1,1 +1,1 @@
-Welcome to the cbws wiki!
+Welcome to Hajazi tutorial!
